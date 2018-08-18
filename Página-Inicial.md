@@ -17,5 +17,5 @@ GameColorBI é como chamamos esse projeto.
 |Alan Ronison de Lima|[@alanrslima](https://github.com/alanrslima)|alanronison.lima@gmail.com|
 |André Eduardo|[@Andre-Eduardo](https://github.com/Andre-Eduardo)|andre.eduardo11@hotmail.com|
 |Arthur Alves Rodrigues|[@arthurarp](https://github.com/arthurarp)|arthurarp97@gmail.com|
-|Ingrid C. Soares|[@ingrdst(https://github.com/ingrdst)|ingr.dcg@gmail.com|
+|Ingrid C. Soares|[@ingrdst](https://github.com/ingrdst)|ingr.dcg@gmail.com|
 |Marco Antônio de Lima|[@markinlimac](https://github.com/markinlimac)|markinlimac@gmail.com|
