@@ -5,6 +5,12 @@ ___
 
 ## Índice
 
+[1. O que é um cronograma? ](#1)
+
+[2. O que é um cronograma ágil?](#2)
+
+[3. Por quê usar cronograma ágil?](#3)
+
 
 ____
 
@@ -27,4 +33,5 @@ Além disso, o cronograma ajuda a monitorar o desempenho do seu time, afinal, ca
 
 ## Bibliografia 
 [1 - Cronograma ágil: o que é e para que serve?](https://gaea.com.br/cronograma-agil-o-que-e-e-para-que-serve/)
+
 [2 - Gerenciamento de um projeto ágil: uma visão prática ](https://www.projectbuilder.com.br/blog/gerenciamento-de-um-projeto-agil-uma-visao-pratica/)
