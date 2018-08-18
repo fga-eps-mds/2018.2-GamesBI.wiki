@@ -1,3 +1,3 @@
-# Conhecimentos Gerais ( 1ª Release ) 
+# Conhecimentos gerais do projeto
 
 # Release 1
