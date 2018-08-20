@@ -1,6 +1,6 @@
 ﻿<h1 align="center">GamecolorBi</h1>
 
-![logo](https://imgur.com/WffHKjg)
+![logo](https://i.imgur.com/3YO23YF.png )
 
 # Conhecimentos Gerais (1ª Release)
 
