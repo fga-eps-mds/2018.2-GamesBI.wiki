@@ -47,31 +47,31 @@
   </tr>
  <tr>
     <td align = "center"> Alan Lima</th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> </th>
   </tr>
  <tr>
     <td align = "center"> André Eduardo</th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
     <td align = "center"> Arthur Alves</th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
     <td align = "center"> Ingrid Soares </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
     <td align = "center"> Marco Antônio </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> </th>
   </tr>
@@ -106,31 +106,31 @@
   </tr>
  <tr>
     <td align = "center"> Alan Lima</th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> </th>
   </tr>
  <tr>
     <td align = "center"> André Eduardo</th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
     <td align = "center"> Arthur Alves</th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
     <td align = "center"> Ingrid Soares </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
     <td align = "center"> Marco Antônio </th>
-    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> :heavy_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> </th>
   </tr>
