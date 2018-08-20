@@ -2,7 +2,7 @@
 
 ![logo](https://i.imgur.com/Awwz40d.png)
 
-﻿# Políticas do repositório
+# Políticas do repositório
 
 - [Commits](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Commits)
 
