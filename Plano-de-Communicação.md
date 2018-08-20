@@ -20,7 +20,7 @@ A seguir é apresentada uma tabela com as ferramentas que serão utilizadas para
 | ![Gantter](https://lh3.googleusercontent.com/qEmGVIhG2Ld5L2nZ_THmfyl-qKHem90FkI6rT71PIOKQhKcfp9Nlw_-aba04zyH0Opcz8_1LPg=w128-h128-e365) | Gantter | Utilizado para gerar o cronograma  etc. |
 | ![Draw.io](https://goo.gl/BErLQB) | Draw.io| Utilizado para gerar os caminhos críticos |
 
-Tabela 1 - Ferramentas utilizadas no projeto.
+_Tabela 1 - Ferramentas utilizadas no projeto._
 
 # Estratégia de comunicação
 
@@ -33,6 +33,8 @@ A comunicação da equipe deve acontecer se forma constante com o intuito de sem
 |Reuniões Online    |Seg - Sex 20:00         |Reunião de execução das atividades.              | Opcional     |
 |Reuniões diárias   |Seg - Sex 13:45 ás 14:00|Reunião diária para                              |Fixa          |
 
+_Tabela 2 - Dia e hora das reuniões da equipe_
+
 ## Comunicação externa
 A comunicação com o cliente é feita através de e-mail,e quando necessário, reuniões através da ferramenta Hangouts on air, que é um sistema de gravar as reuniões e disponibilizá-las pelo youtube para quando algum interessado não possa comparecer a reunião, possa assistir depois e ficar a par do que foi debatido. As informações sobre o projeto serão disponibilizados através dos artefatos produzidos pelo time. Estes documentos são:
 
@@ -41,3 +43,5 @@ A comunicação com o cliente é feita através de e-mail,e quando necessário, 
 |Termo de abertura do projeto| Formalizar o início do projeto.|
 |Documento de visão       | Alinhar a visão da equipe e dos steakholders sobre o projeto|
 |Documento de arquitetura | Apresentar uma visão arquitetural que especifica a implementação para o desenvolvedor.|
+
+_Tabela 3 - Artefatos produzidos pela equipe afim de fornecer informações sobre o projeto_
