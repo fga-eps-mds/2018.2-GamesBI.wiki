@@ -1,6 +1,6 @@
-﻿<h1 align="center">EPS-MDS</h1>
+﻿<h1 align="center">GamecolorBi</h1>
 
-![logo](https://goo.gl/KQQCTE)
+![logo](https://imgur.com/WffHKjg)
 
 # Conhecimentos Gerais (1ª Release)
 
