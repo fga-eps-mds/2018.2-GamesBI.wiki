@@ -14,7 +14,7 @@
 <hr>
 
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Plano-de-Communica%C3%A7%C3%A3o)
-    * [Atas de treinamentos]()
+    * [Atas de treinamentos](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Atas-de-Treinamentos)
     * [Atas de reuniões]()
 
 <hr>
