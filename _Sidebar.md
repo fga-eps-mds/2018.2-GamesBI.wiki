@@ -1,4 +1,4 @@
-﻿<h1 align="center">GamecolorBi</h1>
+﻿<h1 align="center">GameColorBI</h1>
 
 ![logo](https://i.imgur.com/Awwz40d.png)
 
