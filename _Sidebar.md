@@ -1,3 +1,7 @@
+﻿<h1 align="center">EPS-MDS</h1>
+
+![logo](https://goo.gl/KQQCTE)
+
 # Conhecimentos Gerais (1ª Release)
 
 - [Como construir uma EAP](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-uma-EAP)
