@@ -17,8 +17,8 @@ A seguir é apresentada uma tabela com as ferramentas que serão utilizadas para
 | ![Google-drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/Google-Drive.png) | Google drive | Utilizado como ferramenta de comunicação estática, onde os artefatos são mantidos, caso necessário. |
 | ![hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/hangouts.png) | Hangouts | Ferramenta utilizada para reuniões online. |
 | ![github](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/github.png) | Github | Utilizado para disponibilizar e alterar documentos para todos através da wiki |
-| ![Gantter]() | Gantter | Utilizado para gerar o cronograma  etc. |
-| ![Draw.io]() | Draw.io| Utilizado para gerar os caminhos críticos |
+| ![Gantter](https://lh3.googleusercontent.com/qEmGVIhG2Ld5L2nZ_THmfyl-qKHem90FkI6rT71PIOKQhKcfp9Nlw_-aba04zyH0Opcz8_1LPg=w128-h128-e365) | Gantter | Utilizado para gerar o cronograma  etc. |
+| ![Draw.io](https://goo.gl/BErLQB) | Draw.io| Utilizado para gerar os caminhos críticos |
 
 Tabela 1 - Ferramentas utilizadas no projeto.
 
