@@ -1,8 +1,8 @@
 # Conhecimentos Gerais (1ª Release)
 
-* [Como construir uma EAP](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-uma-EAP)
+- [Como construir uma EAP](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-uma-EAP)
+- [Como construir o cronograma](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-um-cronograma#1)
 
-* [Como construir o cronograma](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-um-cronograma#1)
+# Release 1 
 
-
-# Release 1
+- [Plano de comunicação](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Plano-de-Communica%C3%A7%C3%A3o)
