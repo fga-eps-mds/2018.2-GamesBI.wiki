@@ -9,4 +9,14 @@
 
 # Release 1 
 
-- [Plano de comunicação](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Plano-de-Communica%C3%A7%C3%A3o)
+  <h4>Gerência do Projeto</h4>
+
+<hr>
+
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Plano-de-Communica%C3%A7%C3%A3o)
+    * [Atas de treinamentos]()
+    * [Atas de reuniões]()
+
+<hr>
+
+ <h4>Desenvolvimento de Software</h4>
