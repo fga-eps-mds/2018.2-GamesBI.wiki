@@ -11,7 +11,7 @@
 - [Como construir uma EAP](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-uma-EAP)
 - [Como construir o cronograma](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Como-construir-um-cronograma#1)
 
-# Release 1 
+﻿<h1 align="center">Release 1</h1>
 
   <h4>Gerência do Projeto</h4>
 
