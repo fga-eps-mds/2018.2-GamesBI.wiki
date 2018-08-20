@@ -22,4 +22,9 @@
 
 <hr>
 
+* [Plano de Gamificação](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Plano-de-Gamifica%C3%A7%C3%A3o)
+    * [Relatório de aplicação da gamificação]()
+
+<hr>
+
  <h4>Desenvolvimento de Software</h4>
