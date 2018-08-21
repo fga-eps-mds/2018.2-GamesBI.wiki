@@ -29,3 +29,8 @@
 <p align = "justify">Como um dos maiores riscos no decorrer dos projetos feitos na Universidade é a desistência por parte dos alunos e/ou desestímulo, o time de GPP quis buscar alguma opção que vise mitigar esses riscos, e então surgiu o tema da Gamificação que vem provando ser uma opção para lidar com esse tipo de risco. </p>
 
 ## 3. Perfil da equipe
+
+Para uma melhor elaboração de um plano de gamificação,muitas variáveis deve ser levadas em consideração. Por ser 
+focada nas pesoas e na sua produtividade e bem estar, a gamificação deve ser planejada de forma que satisfaça o perfil da equipe para evitar falta de sinergia entre a gamificação aplicada e o alvo. Em uma equipe em que a maioria dos membros são competitivos, não seria proveitoso a implementação de uma gamificação colaborativa, visto que para melhores resultados o processo tem de ser sinérgico.
+
+Para definir o perfil da equipe foi aplicado um questionário de perfil comportamental, e os resultados foram analisados pelo site [Perfil Comportamental]() , também foi aplicada uma dinâmica de reconhecimento , os dados foram compilados em uma tabela e analisados e organizados pela equipe de EPS
