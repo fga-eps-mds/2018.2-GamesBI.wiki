@@ -7,7 +7,7 @@ GameColorBI é como chamamos esse projeto.
 |----|------|--------|
 |Augusto Moreno Vilarins|[@augustovilarins](https://github.com/augustovilarins)|augusto.vilarins@gmail.com|
 |Bruno Rodrigues Santos|[@BRZangado](https://github.com/BRZangado)|bruesmanbruesman@hotmail.com|
-|Emanuel Belchior Elias|[@Nukdown](https://github.com/Nukdown)|nukdown@aluno.unb.br|
+|Emanoel Belchior E de França|[@Nukdown](https://github.com/Nukdown)|nukdown@aluno.unb.br|
 |Felipe Osório de Oliveira|[@felipe72](https://github.com/felipe72)|felipe.osorio72@outlook.com.br|
 
 ## Equipe de MDS
