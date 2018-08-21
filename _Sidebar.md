@@ -4,9 +4,9 @@
 
 # Políticas do repositório
 
+- [Código de conduta](https://github.com/fga-eps-mds/2018.2-GameColorBI/blob/master/CODE_OF_CONDUCT.md)
 - [Commits](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Commits)
 - [Pull Request](https://github.com/fga-eps-mds/2018.2-GameColorBI/blob/master/PULL_REQUEST_TEMPLATE.md)
-- [Código de conduta](https://github.com/fga-eps-mds/2018.2-GameColorBI/blob/master/CODE_OF_CONDUCT.md)
 
 # Conhecimentos Gerais (1ª Release)
 
