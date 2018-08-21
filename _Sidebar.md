@@ -5,6 +5,7 @@
 # Políticas do repositório
 
 - [Commits](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/Commits)
+- [Pull Request](https://github.com/fga-eps-mds/2018.2-GameColorBI/blob/master/PULL_REQUEST_TEMPLATE.md)
 
 # Conhecimentos Gerais (1ª Release)
 
