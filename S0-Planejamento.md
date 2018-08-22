@@ -31,8 +31,9 @@ Alan "alanrslima" | :white_check_mark:
 André "Andre-Eduardo" | :white_check_mark: 
 Arthur "arthurarp" | :white_check_mark: 
 Augusto "augustovilarins" | :white_check_mark: 
-Bruno "BRZangado" | :white_check_mark: 
+Bruno "BRZangado" | :x: 
 Emanoel "Nukdown" | :white_check_mark: 
 Felipe "felipe72" | :white_check_mark: 
+Ingrid "ingrdst" | :white_check_mark:
 Marco "markinlimac" | :white_check_mark: 
  
