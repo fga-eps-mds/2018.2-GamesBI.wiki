@@ -1,4 +1,4 @@
-# Planejamento da Sprint
+# Planejamento da Sprint 0
 
 ## Período
 
