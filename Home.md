@@ -1,7 +1,7 @@
 # Bem vindo a wiki do projeto GameColorBI!
-GameColorBI é como chamamos esse projeto.
+GamesBI é como chamamos esse projeto.
 
-## Equipe de GPP
+## Equipe de Engenharia de Produto
 
 |Nome|GitHub|Email
 |----|------|--------|
