@@ -30,7 +30,7 @@
 
 <hr>
 
-* [Sprint 0]()
+* **Sprint 0**
     * [Planejamento](https://github.com/fga-eps-mds/2018.2-GameColorBI/wiki/S0-Planejamento)
     * [Resultados]()
  <h4>Desenvolvimento de Software</h4>
