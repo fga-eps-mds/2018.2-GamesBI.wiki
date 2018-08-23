@@ -13,6 +13,17 @@
 
 ## Papéis
 
+Membro | Papel 
+:-----: | :--------:
+Alan "alanrslima" | Desenvolvedor 
+André "Andre-Eduardo" | Desenvolvedor 
+Arthur "arthurarp" | Desenvolvedor 
+Ingrid "ingrdst" | Desenvolvedor
+Marco "markinlimac" | Desenvolvedor
+Augusto "augustovilarins" | Engenheiro de produto 
+Bruno "BRZangado" | Data Science 
+Emanoel "Nukdown" | Scrum Master 
+Felipe "felipe72" | Arquiteto/DevOps  
 
 ## Backlog
 
@@ -23,7 +34,7 @@
 <p align = "justify"> O pareamento não foi realizado pela decisão que os treinamentos teóricos e práticas "DOJO" seriam melhor para a integração da equipe e nivelamento de conhecimento em nível macro.
 
 ## Presença
-
+### Sprint Planning
 
 Membro | Presente 
 :-----: | :--------:
@@ -36,4 +47,17 @@ Emanoel "Nukdown" | :white_check_mark:
 Felipe "felipe72" | :white_check_mark: 
 Ingrid "ingrdst" | :white_check_mark:
 Marco "markinlimac" | :white_check_mark: 
- 
+
+### Daily Meetings
+
+Membro | 20/08 | 21/08 | 22/08 | 23/08 | 24/08 
+:-----: | :--------: | :--------: | :--------: | :--------: | :--------:
+Alan "alanrslima" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | |
+André "Andre-Eduardo" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
+Arthur "arthurarp" | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: | |
+Augusto "augustovilarins" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | |
+Bruno "BRZangado" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
+Emanoel "Nukdown" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
+Felipe "felipe72" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
+Ingrid "ingrdst" | :white_check_mark:| :white_check_mark: | :white_check_mark: | :white_check_mark: | |
+Marco "markinlimac" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
