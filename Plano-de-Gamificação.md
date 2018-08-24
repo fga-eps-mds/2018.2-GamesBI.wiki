@@ -34,3 +34,29 @@ Para uma melhor elaboração de um plano de gamificação,muitas variáveis deve
 focada nas pesoas e na sua produtividade e bem estar, a gamificação deve ser planejada de forma que satisfaça o perfil da equipe para evitar falta de sinergia entre a gamificação aplicada e o alvo. Em uma equipe em que a maioria dos membros são competitivos, não seria proveitoso a implementação de uma gamificação colaborativa, visto que para melhores resultados o processo tem de ser sinérgico.
 
 Para definir o perfil da equipe foi aplicado um questionário de perfil comportamental, e os resultados foram analisados pelo site [Perfil Comportamental]() , também foi aplicada uma dinâmica de reconhecimento , os dados foram compilados em uma tabela e analisados e organizados pela equipe de EPS
+
+## 4. Como aplicar a gamificação dentro do nosso ambiente?
+
+A gamificação no ambiente EPS-MDS pode ser feita com base em um sistema de recompensas dadas ao time de desenvolvimento de acordo com o esforço/agregação de valor empregados pelos membros do time na matéria.
+
+Cada atividade entrega no prazo, hora trabalhada, assiduidade nas reuniões, votação da equipe acerca do esforço/agregação de valor e outros parâmetros valerão tokens e esses tokens devem ser trocados ao final de cada sprint por uma insígnia.
+
+No final de cada release será apresentado as insígnias conquistadas por cada integrante do time de desenvolvimento e poderão ser trocadas por recompensas ao final da release.
+
+## 5. Como coletar tokens?
+
+A coleta de tokens durante o processo ágil será feita através de:
+
+* Votação anônima
+
+* Assiduidade nas reuniões
+
+* Pontualidade nas reuniões
+
+* Pontos de história feitos por Sprint
+
+O jogador pode ganhar ou perder tokens de acordo com o cumprimento ou não de prazos, assiduidade ou através da votação.
+
+## 6. Tabela de pontuações
+
+
