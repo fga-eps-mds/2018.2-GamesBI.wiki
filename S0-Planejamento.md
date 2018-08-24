@@ -50,7 +50,7 @@ Marco "markinlimac" | :white_check_mark:
 
 ### Daily Meetings
 
-Membro | Segunda | Terça | Quarta | Quinta | 24/08 
+Membro | Segunda | Terça | Quarta | Quinta | Sexta 
 :-----: | :--------: | :--------: | :--------: | :--------: | :--------:
 Alan "alanrslima" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | |
 André "Andre-Eduardo" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
