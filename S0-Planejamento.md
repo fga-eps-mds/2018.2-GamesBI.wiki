@@ -50,14 +50,18 @@ Marco "markinlimac" | :white_check_mark:
 
 ### Daily Meetings
 
-Membro | Segunda | Terça | Quarta | Quinta | Sexta 
+Membro | Segunda | Terça | Quarta | Quinta | Sexta* 
 :-----: | :--------: | :--------: | :--------: | :--------: | :--------:
-Alan "alanrslima" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | |
-André "Andre-Eduardo" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
-Arthur "arthurarp" | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: | |
-Augusto "augustovilarins" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | |
-Bruno "BRZangado" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
-Emanoel "Nukdown" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
-Felipe "felipe72" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
-Ingrid "ingrdst" | :white_check_mark:| :white_check_mark: | :white_check_mark: | :white_check_mark: | |
-Marco "markinlimac" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | |
+Alan "alanrslima" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: |:white_check_mark: |
+André "Andre-Eduardo" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark: |
+Arthur "arthurarp" | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: | :white_check_mark:|
+Augusto "augustovilarins" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :white_check_mark:|
+Bruno "BRZangado" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark: |
+Emanoel "Nukdown" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:|
+Felipe "felipe72" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark: |
+Ingrid "ingrdst" | :white_check_mark:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:|
+Marco "markinlimac" | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |:white_check_mark: |
+
+
+
+* Reunião feita remotamente devido ao evento corrido na FGA(10 anos)
