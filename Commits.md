@@ -15,7 +15,8 @@
   * [DEL] - QUando código/feature é deletada
   * [UPDATE] - Quando código/feature existente é atualizada ou refatorada
   * [FIX] - Correção de bugs, código quebrado, etc
-
+  * [DOC] - Alterações nos docs do projeto
+ 
 * <2> o número da issue relacionada
 * <3> Texto explicativo sobre o que foi realizado:
   * Todos os textos em INGLÊS
