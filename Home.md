@@ -1,4 +1,6 @@
-# Bem vindo a wiki do projeto GameColorBI!
+# A documentação se encontra em: 
+# https://fga-eps-mds.github.io/2018.2-GamesBI/
+
 GamesBI é como chamamos esse projeto.
 
 ## Equipe de Engenharia de Produto
@@ -10,7 +12,7 @@ GamesBI é como chamamos esse projeto.
 |Emanoel Belchior E de França|[@Nukdown](https://github.com/Nukdown)|nukdown@aluno.unb.br|
 |Felipe Osório de Oliveira|[@felipe72](https://github.com/felipe72)|felipe.osorio72@outlook.com.br|
 
-## Equipe de MDS
+## Equipe de Desenvolvimento de Software
 
 |Nome|GitHub|Email
 |----|------|--------|
@@ -19,3 +21,4 @@ GamesBI é como chamamos esse projeto.
 |Arthur Alves Rodrigues|[@arthurarp](https://github.com/arthurarp)|arthurarp97@gmail.com|
 |Ingrid C. Soares|[@ingrdst](https://github.com/ingrdst)|ingr.dcg@gmail.com|
 |Marco Antônio de Lima|[@markinlimac](https://github.com/markinlimac)|markinlimac@gmail.com|
+|Lucas Machado|[@lmmLucasMachado](https://github.com/lmmlucasmachado)|lmlucasmachadom@gmail.com|
